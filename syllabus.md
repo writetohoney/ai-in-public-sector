@@ -75,6 +75,8 @@ How did we get here, and why does AI matter for public servants specifically? Ov
  
 We open with the question the whole course rests on, and it is older than AI: **does technology drive history?** If technological change is autonomous and inevitable, public servants are passengers, and governance is at best damage control. If technologies are social products — made by particular people, funded by particular interests, and susceptible to democratic control — then the choices in this course are real ones. Smith and Marx's collection is the classic statement of that dilemma, and the "AI is inevitable" rhetoric students will meet all term is a direct descendant of the determinism it examines. We return to this in Session 12.
  
+{% include diagrams/session-1.html %}
+ 
 *Tension: Wanting to be modern versus wanting to be accountable.*
  
 *Discussion: Where is government going with AI, and what should the public servant's role be in shaping it? Is any of it inevitable?*
@@ -93,6 +95,8 @@ We open with the question the whole course rests on, and it is older than AI: **
  
 A plain-language, no-code primer on machine learning and large language models: training versus inference, what a model is and is not, the AI lifecycle (development → deployment → monitoring), and where the characteristic failure modes appear. You cannot govern, procure, or evaluate what you do not understand.
  
+{% include diagrams/session-2.html %}
+ 
 *Tension: The pull of a powerful new tool versus the duty to understand what you are deploying.*
  
 *Discussion: Now that you can see roughly how it works, what claim about AI can you interrogate that you couldn't last week?*
@@ -106,6 +110,8 @@ A plain-language, no-code primer on machine learning and large language models: 
 ### Session 3 — What Is AI For in Government? Capabilities, Hype, and the Limits of Data
  
 The archetypal public-sector uses of AI — drafting, summarizing, triage, translation, pattern-finding — and how to tell realistic capability from hype. A model's usefulness is contingent on data quality, organizational context, and politics; commissioning systems on the false belief that data is better than it is remains a classic digital-era mistake.
+ 
+{% include diagrams/session-3.html %}
  
 *Tension: The promise of capability versus the reality of messy data, context, and politics.*
  
@@ -126,6 +132,8 @@ The archetypal public-sector uses of AI — drafting, summarizing, triage, trans
  
 The public-administration grounding of the course. How government actually decides, funds, procures, and delivers — departments and agencies, decision-making and finance, IT procurement and human resources — and where AI enters that machinery. Vendor dependence and the accountability questions it raises.
  
+{% include diagrams/session-4.html %}
+ 
 *Tension: Building state capacity versus depending on external vendors for critical AI systems.*
  
 *Discussion / Case: How does an AI system actually get approved, funded, and procured in your government? Where could it go wrong? Anchor to a procurement failure students know — e.g. Canada's ArriveCAN, the UK's Post Office Horizon scandal, the US healthcare.gov launch, or a local equivalent.*
@@ -141,6 +149,8 @@ The public-administration grounding of the course. How government actually decid
 ### Session 5 — Building, Procuring & Modernizing Public-Sector AI: Systems, Agents, and Legacy
  
 How public-sector AI actually gets built and bought: components and "government as a platform," build-versus-buy, "data-aware" procurement, and the fast-arriving world of agentic AI. The flagship live case is **Alberta's Velocity White Papers** (2026) — a bold, open-sourced program that used AI agents to review hundreds of millions of lines of legacy code and proposes to collapse scores of systems into a handful, framed around efficiency, security, and cost. We treat Alberta as an impressive delivery story here; we return to critique it on governance grounds in Session 12.
+ 
+{% include diagrams/session-5.html %}
  
 *Tension: Modernizing at speed and scale versus the deliberation, oversight, and rights questions that speed can crowd out.*
  
@@ -158,6 +168,8 @@ How public-sector AI actually gets built and bought: components and "government 
 ### Session 6 — Data, Automated Decisions & Algorithmic Harm
  
 Government data as an asset and a hazard. Administrative, actively-collected, and passively-generated data; automated and algorithmic decision-making; and the characteristic harms — bias, discrimination, exclusion, automation bias — that fall hardest on communities already marginalized by state and society.
+ 
+{% include diagrams/session-6.html %}
  
 *Tension: The value of joining and using data versus the harms of surveillance, bias, and exclusion; security versus accessibility.*
  
@@ -181,6 +193,8 @@ Use this time to catch up on readings, submit any work within the permitted wind
  
 Human-centred and service design in government, accessibility, and administrative burden — and the hardest governance question AI raises: meaningful human control. When a decision is made by or through a system, who is accountable, and how can a person affected by it get an explanation and contest it? If the honest answer is "no one" and "they can't," the system should not be making that decision.
  
+{% include diagrams/session-8.html %}
+ 
 *Tension: Automating a service versus preserving accessible, humane, contestable decisions.*
  
 *Discussion: For a real automated public-sector decision, trace the accountability and the route to contest it. Does a genuine human role survive?*
@@ -196,6 +210,8 @@ Human-centred and service design in government, accessibility, and administrativ
 ### Session 9 — Responsible AI: Bias, Equity, Auditing & Assurance
  
 What responsible AI looks like in practice inside government: algorithmic impact assessment, independent auditing, transparency and disclosure, and equity frameworks. National guidance as a working example, and the capabilities — algorithmic auditing, "data-aware" procurement — most governments have yet to build.
+ 
+{% include diagrams/session-9.html %}
  
 *Tension: Moving quickly to capture AI's benefits versus building the guardrails that earn public trust.*
  
@@ -214,6 +230,8 @@ What responsible AI looks like in practice inside government: algorithmic impact
  
 AI safety in both technical and policy senses, framed for public servants rather than engineers: red-teaming, evaluation frameworks, misuse risks, and how frontier-risk thinking should shape government procurement and deployment. A grounded look at where capabilities may be heading — with a health warning about speculation.
  
+{% include diagrams/session-10.html %}
+ 
 *Tension: Capturing the upside of increasingly capable systems versus maintaining control and evaluation over them.*
  
 *In-class simulation: A small-group red-team exercise on a proposed public-sector AI deployment.*
@@ -229,6 +247,8 @@ AI safety in both technical and policy senses, framed for public servants rather
 ### Session 11 — Governing AI I: Domestic Frameworks & the Regulatory Toolkit
  
 How governments actually regulate AI at home: risk-based approaches, algorithmic accountability requirements, procurement standards, disclosure duties, and the role of sectoral regulators. AI cannot be governed as a one-time decision — governance entry points run across the whole lifecycle.
+ 
+{% include diagrams/session-11.html %}
  
 *Tension: Enabling innovation and adoption versus building enforceable accountability.*
  
@@ -252,6 +272,8 @@ Set against the EU AI Act and OECD principles, the two cases pose the course's c
  
 **A third position, against both.** Vertesi, boyd, Taylor and Shestakofsky argue that most of what passes for AI critique and governance — including debates about what AI *is*, whether it is inevitable, how disruptive it will be, whether it is safe, and how to regulate it — functions as a set of *decoys*. Each looks like accountability while drawing attention away from the material political economy: the networks of capital, infrastructure, chips, data centres, and elite relationships that make "the Project of AI" possible. On this reading, a jurisdiction can write an admirable Basic Act or ship an impressive modernization program and leave the actual locus of power entirely untouched. Their "regulatory decoy" names the EU AI Act specifically; their "inevitability decoy" is the direct heir to the technological determinism we opened with in Session 1. Students should test this argument as hard as they test Alberta's numbers — it is a strong claim, and it risks implying that no institutional reform matters.
  
+{% include diagrams/session-12.html %}
+ 
 *Tension: Deliver first versus govern first — and whether either, alone, is a complete theory of AI in the public sector.*
 
 **From states to institutions.** Taiwan and Alberta are *national and provincial* models, but the same variation runs down to the level of the department, agency, Crown corporation, and unit, which is where most students actually work. Before this session, review the [governance models catalogue](resources/governance-models.md): ten approaches to governing and guardrailing AI, and why an arm's-length body's governance problem is genuinely different from a core department's. The comparative lens is the same at every scale: deliver-first versus govern-first, and what each leaves out.
@@ -270,6 +292,8 @@ Set against the EU AI Act and OECD principles, the two cases pose the course's c
  
 The legal, budgetary, procurement, cultural, political, and legacy-IT barriers public servants meet when trying to change government with AI — and how "digital champions" navigate them. A callback to Alberta: legacy modernization is exactly the barrier Alberta's agentic approach attacks, so what does responsible, accountable change management look like at that scale?
  
+{% include diagrams/session-13.html %}
+ 
 *Tension: The stability and continuity government must provide versus the change it must be capable of.*
  
 *Discussion: Your team's AI proposal meets the barriers. How do you actually get it through — without cutting the corners that produce the next procurement scandal? And is your proposal H2+ or H2− — does getting it through actually change the operating model, or just relieve pressure on it?*
@@ -286,6 +310,8 @@ The legal, budgetary, procurement, cultural, political, and legacy-IT barriers p
 ### Session 14 — Final Presentations: The Future of AI in the Public Sector
  
 Groups present their policy intervention or AI-agent prototype to the class and an invited panel, followed by a synthesizing discussion: where the public sector goes next, and the role of the people in the room in shaping it.
+ 
+{% include diagrams/session-14.html %}
  
 **Diagnostic — complete.** Bring your seven entries together: the two or three dimensions that most constrain adaptation in your institution, sequenced interventions, and a return to the intuition you recorded in Session 1. What did you get wrong, and what changed your mind?
  

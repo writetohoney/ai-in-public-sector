@@ -1,0 +1,69 @@
+# The fourteen sessions, used by the home page course map and the readings page.
+# anchor: the heading id on the syllabus page. dimension: the diagnostic dimension assessed that week.
+- n: 1
+  title: "Why this, why now"
+  anchor: session-1--orientation-ai-in-the-public-sector--why-this-why-now
+  line: Wanting to be modern versus wanting to be accountable.
+  dimension: Choose your institution
+- n: 2
+  title: How modern AI works
+  anchor: session-2--how-modern-ai-works-a-primer-for-public-servants
+  line: The pull of a powerful new tool versus the duty to understand it.
+- n: 3
+  title: What is AI for in government?
+  anchor: session-3--what-is-ai-for-in-government-capabilities-hype-and-the-limits-of-data
+  line: The promise of capability versus messy data, context and politics.
+  dimension: Sensing
+- n: 4
+  title: The machinery of government
+  anchor: session-4--the-machinery-of-government-where-ai-gets-made-bought-and-funded
+  line: Building state capacity versus depending on vendors.
+  dimension: Absorptive capacity
+- n: 5
+  title: Building, procuring and modernizing
+  anchor: session-5--building-procuring--modernizing-public-sector-ai-systems-agents-and-legacy
+  line: Modernizing at speed versus the oversight that speed crowds out.
+  dimension: Self-legibility
+- n: 6
+  title: Data, automated decisions and harm
+  anchor: session-6--data-automated-decisions--algorithmic-harm
+  line: The value of joining data versus surveillance, bias and exclusion.
+- n: 7
+  title: Reading week
+  anchor: session-7--reading-week--project-scoping
+  line: No class. Catch up, and scope your final project.
+  break: true
+- n: 8
+  title: The human in the loop
+  anchor: session-8--design-administrative-burden--the-human-in-the-loop
+  line: Automating a service versus humane, contestable decisions.
+  dimension: Feedback and correction
+- n: 9
+  title: Responsible AI
+  anchor: session-9--responsible-ai-bias-equity-auditing--assurance
+  line: Moving quickly versus building the guardrails that earn trust.
+  dimension: Legitimacy
+- n: 10
+  title: AI safety and red-teaming
+  anchor: session-10--ai-safety-frontier-risk--red-teaming-for-government
+  line: Capturing the upside versus keeping control and evaluation.
+  dimension: Acting under uncertainty
+- n: 11
+  title: "Governing AI I: domestic frameworks"
+  anchor: session-11--governing-ai-i-domestic-frameworks--the-regulatory-toolkit
+  line: Enabling innovation versus enforceable accountability.
+- n: 12
+  title: "Governing AI II: Taiwan, Alberta and beyond"
+  anchor: session-12--governing-ai-ii-comparative-approaches--taiwan-alberta--beyond
+  line: Deliver first versus govern first.
+- n: 13
+  title: Leading AI change in government
+  anchor: session-13--overcoming-barriers--leading-ai-change-in-government
+  line: Stability versus the capacity to change.
+  dimension: Structural flexibility
+- n: 14
+  title: Final presentations
+  anchor: session-14--final-presentations-the-future-of-ai-in-the-public-sector
+  line: Present your project, and complete the diagnostic.
+  dimension: Complete the assessment
+  break: true

@@ -1,0 +1,320 @@
+# The course reading list. The readings page (readings.html) is built from this file,
+# and the syllabus remains the source of record: change a reading there and here together.
+# kind: read (default), local (choose one from your own jurisdiction) or optional.
+# source: who wrote it, used for the "who wrote it" bar.
+- session: 1
+  title: "Does Technology Drive History? The Dilemma of Technological Determinism"
+  by: Merritt Roe Smith and Leo Marx (eds.), MIT Press
+  year: "1994"
+  type: Book
+  source: Researchers
+  url: https://mitpress.mit.edu/9780262193474/does-technology-drive-history/
+  note: Start with Smith's "Technological Determinism in American Culture", Heilbroner's "Do Machines Make History?" and Hughes's "Technological Momentum".
+- session: 1
+  title: GenAI for Everyone
+  by: DeepLearning.AI
+  year: ""
+  type: Course
+  source: Explainers and scenarios
+  url: https://www.deeplearning.ai/courses/generative-ai-for-everyone/
+- session: 1
+  title: Implementing AI in the Public Sector
+  by: Mergel, Dickinson, Stenvall and Gasco
+  year: "2024"
+  type: Paper
+  source: Researchers
+  url: https://www.tandfonline.com/doi/full/10.1080/14719037.2023.2231950
+- session: 1
+  title: Digital transformation toward AI-augmented public administration
+  by: Ahn and Chen
+  year: "2022"
+  type: Paper
+  source: Researchers
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0740624X21001003
+- session: 1
+  title: Your jurisdiction's national or state AI strategy
+  by: Your government
+  year: ""
+  type: Strategy
+  source: Governments
+  kind: local
+  note: Most governments now publish one, for example the UK, Singapore, or the EU's coordinated plan.
+- session: 2
+  title: Large Language Models, explained
+  by: Lee and Trott
+  year: ""
+  type: Explainer
+  source: Explainers and scenarios
+  url: https://www.understandingai.org/p/large-language-models-explained-with
+- session: 2
+  title: What is Machine Learning?
+  by: Apolitical
+  year: ""
+  type: Video
+  source: Explainers and scenarios
+  url: https://vimeo.com/438149588
+- session: 2
+  title: Attention Is All You Need
+  by: Vaswani et al.
+  year: "2017"
+  type: Paper
+  source: Researchers
+  kind: optional
+  url: https://arxiv.org/abs/1706.03762
+  note: Technical. The paper that introduced the transformer.
+- session: 3
+  title: A Three Horizons Framework for Government Reform
+  by: Jennifer Pahlka
+  year: "2026"
+  type: Essay
+  source: Practitioners
+  url: https://www.eatingpolicy.com/p/a-three-horizons-framework-for-government
+  note: The source of the H2+/H2− test used for the rest of the course.
+- session: 3
+  title: Generative AI is already widespread in the public sector
+  by: Bright et al.
+  year: "2024"
+  type: Paper
+  source: Researchers
+  url: https://arxiv.org/pdf/2401.01291
+- session: 3
+  title: "The Parable of Google Flu: Traps in Big Data Analysis"
+  by: Lazer et al.
+  year: "2014"
+  type: Paper
+  source: Researchers
+  url: https://science.sciencemag.org/content/343/6176/1203.full
+- session: 3
+  title: AI Playbook for the UK Government
+  by: UK Government
+  year: ""
+  type: Guidance
+  source: Governments
+  url: https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government
+- session: 4
+  title: A Guide to Reforming Information Technology Procurement in the Government of Canada
+  by: Clarke and Boots
+  year: "2022"
+  type: Report
+  source: Researchers
+  url: https://govcanadacontracts.ca/it-procurement-guide/
+  note: Written for Canada, but the diagnosis of why public-sector IT procurement fails travels.
+- session: 4
+  title: "Breaking All the Rules: IT Procurement in the Government of Canada"
+  by: Clarke and Boots
+  year: "2024"
+  type: Report
+  source: Researchers
+  url: https://amandaclarke.ca/wp-content/uploads/2024/07/2024-06-28-Breaking-All-the-Rules-Information-Technology-Procurement-in-the-Government-of-Canada-for-distribution.pdf
+- session: 4
+  title: One procurement-failure case from your own jurisdiction
+  by: An auditor, inquiry or oversight body
+  year: ""
+  type: Case
+  source: Governments
+  kind: local
+  note: For example the ArriveCAN report (Auditor General of Canada, 2024), the UK Post Office Horizon Inquiry, or the US GAO reports on healthcare.gov. Read for the pattern, not the country.
+- session: 5
+  title: The Velocity White Papers
+  by: Government of Alberta, Ministry of Technology and Innovation
+  year: "2026"
+  type: Report
+  source: Governments
+  url: https://thevelocitywhitepapers.com/
+  note: The figures are the province's own estimates.
+- session: 5
+  title: Alberta is open-sourcing its AI playbook for government
+  by: BetaKit
+  year: "2026"
+  type: News
+  source: Journalists and think tanks
+  url: https://betakit.com/alberta-is-open-sourcing-its-ai-playbook-for-government/
+- session: 5
+  title: "Digital Public Infrastructure and Public Value: What is public about DPI?"
+  by: Eaves, Mazzucato and Vazconcellos
+  year: "2024"
+  type: Paper
+  source: Researchers
+  url: https://www.ucl.ac.uk/bartlett/public-purpose/publications/2024/mar/digital-public-infrastructure-and-public-value-what-public-about-dpi
+- session: 5
+  title: Responsible AI Pattern Catalogue
+  by: Lu et al.
+  year: "2024"
+  type: Paper
+  source: Researchers
+  url: https://dl.acm.org/doi/full/10.1145/3626234
+- session: 6
+  title: Poverty Lawgorithms
+  by: Michele Gilman
+  year: "2020"
+  type: Report
+  source: Researchers
+  url: https://datasociety.net/library/poverty-lawgorithms/
+- session: 6
+  title: Understanding artificial intelligence ethics and safety
+  by: David Leslie
+  year: "2019"
+  type: Guide
+  source: Researchers
+  url: https://www.turing.ac.uk/research/publications/understanding-artificial-intelligence-ethics-and-safety
+- session: 6
+  title: "\"F**k the algorithm\"?: What the world can learn from the UK's A-level grading fiasco"
+  by: Daan Kolkman
+  year: "2020"
+  type: Article
+  source: Researchers
+  url: https://blogs.lse.ac.uk/impactofsocialsciences/2020/08/26/fk-the-algorithm-what-the-world-can-learn-from-the-uks-a-level-grading-fiasco/
+- session: 6
+  title: Why we need inclusive data governance in the age of AI
+  by: Jeni Tennison
+  year: "2024"
+  type: Article
+  source: Journalists and think tanks
+  url: https://www.cigionline.org/articles/why-we-need-inclusive-data-governance-in-the-age-of-ai/
+- session: 8
+  title: "Administrative Burden: Policy-making by Other Means"
+  by: Herd and Moynihan
+  year: "2022"
+  type: Book
+  source: Researchers
+  url: https://www.russellsage.org/sites/default/files/Herd-Moynihan-introduction.pdf
+  note: The introduction.
+- session: 8
+  title: The Twin Faces of Public Sector Design
+  by: Clarke and Craft
+  year: "2019"
+  type: Paper
+  source: Researchers
+  url: https://onlinelibrary.wiley.com/doi/10.1111/gove.12342
+- session: 8
+  title: "More than a digital system: how AI is changing the role of bureaucrats"
+  by: Giest and Klievink
+  year: "2022"
+  type: Paper
+  source: Researchers
+  url: https://www.tandfonline.com/doi/full/10.1080/14719037.2022.2095001
+- session: 9
+  title: One responsible-AI guidance document from your own jurisdiction
+  by: Your government
+  year: ""
+  type: Guidance
+  source: Governments
+  kind: local
+  note: For example the UK AI Playbook, the US OMB memoranda on AI, the EU AI Act, Singapore's Model AI Governance Framework, or Taiwan's AI Basic Act. Compare what each requires with what it merely encourages.
+- session: 9
+  title: "The Ethics of Algorithms: Key Problems and Solutions"
+  by: Tsamados et al.
+  year: "2021"
+  type: Paper
+  source: Researchers
+  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3662302
+- session: 10
+  title: Constitutional AI
+  by: Bai et al.
+  year: "2022"
+  type: Paper
+  source: Researchers
+  url: https://ar5iv.labs.arxiv.org/html/2212.08073
+  note: Read for the governance idea, not the mathematics.
+- session: 10
+  title: AI 2027
+  by: AI Futures Project
+  year: ""
+  type: Scenario
+  source: Explainers and scenarios
+  url: https://ai-2027.com/
+  note: A frontier scenario. Read it critically.
+- session: 10
+  title: "AI in 2025: a gestalt"
+  by: gleech.org
+  year: ""
+  type: Scenario
+  source: Explainers and scenarios
+  url: https://www.gleech.org/ai2025
+  note: A second, contrasting scenario.
+- session: 11
+  title: Automated compliance and the regulation of AI
+  by: LawAI
+  year: ""
+  type: Article
+  source: Journalists and think tanks
+  url: https://law-ai.org/automated-compliance-and-the-regulation-of-ai/
+- session: 11
+  title: The governance misspecification problem
+  by: LawAI
+  year: ""
+  type: Article
+  source: Journalists and think tanks
+  url: https://law-ai.org/the-governance-misspecification-problem/
+- session: 11
+  title: America's AI Action Plan
+  by: The White House
+  year: "2025"
+  type: Strategy
+  source: Governments
+  url: https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf
+  note: For comparison.
+- session: 12
+  title: "Taiwan's Emerging AI Governance: Building from the Basic Act to the Hard Questions of Data and Copyright"
+  by: Kai-Shen Huang, NBR
+  year: "2026"
+  type: Report
+  source: Journalists and think tanks
+  url: https://www.nbr.org/publication/taiwans-emerging-ai-governance-building-from-the-basic-act-to-the-hard-questions-of-data-and-copyright/
+- session: 12
+  title: The Velocity White Papers
+  by: Government of Alberta
+  year: "2026"
+  type: Report
+  source: Governments
+  url: https://thevelocitywhitepapers.com/
+  note: A second reading, this time on governance grounds.
+- session: 12
+  title: "Reckoning with the Political Economy of AI: Avoiding Decoys in Pursuit of Accountability"
+  by: Vertesi, boyd, Taylor and Shestakofsky, FAccT '26
+  year: "2026"
+  type: Paper
+  source: Researchers
+  url: https://arxiv.org/abs/2604.16106
+- session: 12
+  title: EU AI Act, Code of Practice overview
+  by: artificialintelligenceact.eu
+  year: ""
+  type: Guide
+  source: Journalists and think tanks
+  url: https://artificialintelligenceact.eu/code-of-practice-overview/
+- session: 12
+  title: "Taiwan: Public Participation Methods on the Cyberpunk Frontier of Democracy"
+  by: Liz Barry
+  year: "2016"
+  type: Article
+  source: Journalists and think tanks
+  url: https://civichall.org/civicist/vtaiwan-democracy-frontier/
+- session: 13
+  title: AI Meets the Cascade of Rigidity
+  by: Jennifer Pahlka
+  year: "2024"
+  type: Essay
+  source: Practitioners
+  url: https://www.digitalistpapers.com/essays/ai-meets-the-cascade-of-rigidity
+- session: 13
+  title: "Overcoming Barriers to Digital Government: Mapping the Strategies of Digital Champions"
+  by: Wilson and Mergel
+  year: "2022"
+  type: Paper
+  source: Researchers
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0740624X21000903
+- session: 13
+  title: A Civic Technologist's Practice Guide
+  by: Cyd Harrell
+  year: "2020"
+  type: Book
+  source: Practitioners
+  note: Chapters 10 and 11.
+- session: 13
+  title: Recoding America
+  by: Jennifer Pahlka
+  year: "2023"
+  type: Book
+  source: Practitioners
+  note: "Conclusion: For and By People."

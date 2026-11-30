@@ -1,0 +1,174 @@
+---
+layout: default
+title: AI in the Public Sector
+class: home
+---
+
+<section class="hero-wrap">
+  <div class="hero-inner">
+    <span class="eyebrow">A graduate seminar for public servants</span>
+    <h1 class="hero-headline">Governing AI well means <em>holding tensions, not resolving them away.</em></h1>
+    <p class="hero-body">A practical and critical introduction to artificial intelligence in and for government: how modern AI actually works, what it is good for, how it fails, and how to govern and deploy it inside real public institutions. No coding required. Fourteen sessions, open to teach and adapt.</p>
+    <div class="hero-actions">
+      <a class="btn-dark" href="{{ '/syllabus.html' | relative_url }}">Read the syllabus</a>
+      <a class="btn-outline" href="{{ '/resources/adaptive-capacity-diagnostic.html' | relative_url }}">Try the diagnostic</a>
+    </div>
+  </div>
+</section>
+
+<section class="figure-wrap">
+  <div class="inner">
+    {% include hero-illustration.html %}
+  </div>
+</section>
+
+<section class="impact-wrap">
+  <div class="inner">
+    <span class="eyebrow">What the course builds</span>
+    <h2>Fluency to understand AI, <em>judgement to govern it</em></h2>
+    <div class="impact-list">
+      <div class="impact-item">
+        <span class="impact-num">01</span>
+        <p class="impact-text"><span class="impact-title">How AI systems are built, deployed and governed</span>A working, non-technical grasp of data, models, compute and agents, and of the lifecycle from development to monitoring. Enough to interrogate a vendor's claim, not to become an engineer.</p>
+      </div>
+      <div class="impact-item">
+        <span class="impact-num">02</span>
+        <p class="impact-text"><span class="impact-title">What it means for society, equity and democracy</span>Real cases from benefits and registries to legacy modernization and national strategies, read through a public-interest lens, with particular attention to who bears the cost.</p>
+      </div>
+      <div class="impact-item">
+        <span class="impact-num">03</span>
+        <p class="impact-text"><span class="impact-title">Governance that works inside bureaucracies</span>Impact assessments, governance mechanisms and deployment strategies that reflect both technical reality and public values, and that make the tensions visible instead of letting a tool quietly decide them.</p>
+      </div>
+      <div class="impact-item">
+        <span class="impact-num">04</span>
+        <p class="impact-text"><span class="impact-title">Hands-on use of modern AI tools</span>Using generative AI to research, draft, stress-test and prototype, with verification practices strict enough for public-service work.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="map-wrap">
+  <div class="inner">
+    <div class="writing-header">
+      <div>
+        <span class="eyebrow">Course map</span>
+        <h2>Fourteen sessions, <em>one institution</em></h2>
+      </div>
+      <p class="writing-meta">Each week names the tension its theme forces on government. In seven of them, you assess one dimension of a real institution you choose in Session 1.</p>
+    </div>
+    <ol class="course-map">
+      {%- for s in site.data.sessions %}
+      <li class="map-card{% if s.n == 7 %} is-break{% endif %}">
+        {% include icons/session-{{ s.n }}.svg %}
+        <span class="map-num">Session {{ s.n }}</span>
+        <a class="map-title" href="{{ '/syllabus.html' | relative_url }}#{{ s.anchor }}">{{ s.title }}</a>
+        <span class="map-line">{{ s.line }}</span>
+        {%- if s.dimension %}<span class="map-dim">Diagnostic: {{ s.dimension }}</span>{% endif %}
+        {%- assign has = site.data.readings | where: "session", s.n | size -%}
+        {%- if has > 0 %}<a class="map-quiz" href="{{ '/readings.html' | relative_url }}#session-{{ s.n }}">Readings →</a>{% elsif s.n == 14 %}<a class="map-quiz" href="{{ '/assignments/final-project.html' | relative_url }}">Final project brief →</a>{% endif %}
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="diag-wrap">
+  <div class="inner">
+    <div class="writing-header">
+      <div>
+        <span class="eyebrow">The takeaway</span>
+        <h2>An adaptive capacity diagnostic <em>you keep</em></h2>
+      </div>
+      <p class="writing-meta">Most of what you learn about AI will date. Whether an institution can see, decide, absorb and correct at the speed a problem demands will not.</p>
+    </div>
+    {% include diagrams/diagnostic-wheel.html %}
+    <p class="diag-more"><a class="btn-outline" href="{{ '/resources/adaptive-capacity-diagnostic.html' | relative_url }}">Read the full instrument</a></p>
+  </div>
+</section>
+
+<section class="writing-wrap">
+  <div class="inner">
+    <div class="writing-header">
+      <div>
+        <span class="eyebrow">Ways in</span>
+        <h2>Choose the format that fits</h2>
+      </div>
+      <p class="writing-meta">The full course is a graduate seminar. The same material is packaged for leaders and political staff with less time.</p>
+    </div>
+    <div class="writing-grid four">
+      <a class="writing-card" href="{{ '/syllabus.html' | relative_url }}">
+        <span class="writing-card-label">Graduate seminar</span>
+        <span class="writing-card-title">The full syllabus</span>
+        <span class="writing-card-desc">Fourteen sessions with readings, briefing notes, a tensions ledger, the diagnostic and a final project. Free to teach and adapt.</span>
+        <span class="writing-card-link">Read the syllabus →</span>
+      </a>
+      <a class="writing-card" href="{{ '/formats/executive-session.html' | relative_url }}">
+        <span class="writing-card-label">90 minutes</span>
+        <span class="writing-card-title">Executive session</span>
+        <span class="writing-card-desc">A guided self-assessment for senior leaders, who assess their own institution across the seven dimensions in the room and leave with the questions they could not answer.</span>
+        <span class="writing-card-link">See the session plan →</span>
+      </a>
+      <a class="writing-card" href="{{ '/formats/political-staffers-intensive.html' | relative_url }}">
+        <span class="writing-card-label">Three half-days</span>
+        <span class="writing-card-title">Political-staffer intensive</span>
+        <span class="writing-card-desc">For ministerial, legislative and campaign staff: cut through the hype, use AI without getting burned, and advise your principal.</span>
+        <span class="writing-card-link">See the intensive →</span>
+      </a>
+      <a class="writing-card" href="{{ '/resources/tensions-ledger-template.html' | relative_url }}">
+        <span class="writing-card-label">Every week</span>
+        <span class="writing-card-title">The tensions ledger</span>
+        <span class="writing-card-desc">Three lines a week: what is gained, what is risked, and who bears the cost. The course throughline, kept as a running log.</span>
+        <span class="writing-card-link">Open the template →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="toolkit-wrap" id="toolkit">
+  <div class="inner">
+    <span class="eyebrow">Toolkit</span>
+    <h2>Templates, briefs and guides to work from</h2>
+    <div class="toolkit-grid">
+      <a class="tool-card" href="{{ '/resources/governance-models.html' | relative_url }}">
+        {% include icons/session-12.svg %}
+        <span class="tool-title">Governance models</span>
+        <span class="tool-desc">Ten ways public bodies govern AI, and what each one costs.</span>
+      </a>
+      <a class="tool-card" href="{{ '/instructions/ai-research-instructions.html' | relative_url }}">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="8" width="32" height="32" rx="4"/><path d="M15 18 l5 5 -5 5 M24 29 H33"/></svg>
+        <span class="tool-title">AI research instructions</span>
+        <span class="tool-desc">Paste-in rules that make any AI tool readier to say it doesn't know.</span>
+      </a>
+      <a class="tool-card" href="{{ '/ai-policy-agents/' | relative_url }}">
+        {% include icons/session-2.svg %}
+        <span class="tool-title">AI policy agents</span>
+        <span class="tool-desc">Prototype tools, and the five governance questions each must answer.</span>
+      </a>
+      <a class="tool-card" href="{{ '/readings.html' | relative_url }}">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="7" height="30" rx="1.5"/><rect x="16" y="6" width="7" height="34" rx="1.5" class="fill"/><rect x="25" y="12" width="7" height="28" rx="1.5"/><path d="M34 13 l7 -2 7 27 -7 2 z"/></svg>
+        <span class="tool-title">Reading list</span>
+        <span class="tool-desc">Every reading, session by session, plus seven books for the term.</span>
+      </a>
+      <a class="tool-card" href="{{ '/assignments/briefing-note-1.html' | relative_url }}">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M16 16 H32 M16 23 H32 M16 30 H26"/></svg>
+        <span class="tool-title">Briefing note 1</span>
+        <span class="tool-desc">1,500 words for a deputy minister who isn't technical.</span>
+      </a>
+      <a class="tool-card" href="{{ '/assignments/briefing-note-2.html' | relative_url }}">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M16 16 H32 M16 23 H32 M16 30 H32 M16 36 H24"/></svg>
+        <span class="tool-title">Briefing note 2</span>
+        <span class="tool-desc">2,500 words on a topic, or on your institution's weakest dimension.</span>
+      </a>
+      <a class="tool-card" href="{{ '/assignments/final-project.html' | relative_url }}">
+        {% include icons/session-14.svg %}
+        <span class="tool-title">Final project</span>
+        <span class="tool-desc">A policy memo, an AI prototype, or a full capacity assessment.</span>
+      </a>
+      <a class="tool-card" href="{{ '/ai-policy-agents/example-agent/' | relative_url }}">
+        {% include icons/session-9.svg %}
+        <span class="tool-title">Agent template</span>
+        <span class="tool-desc">The starting folder for a Track B prototype.</span>
+      </a>
+    </div>
+  </div>
+</section>
