@@ -1,0 +1,41 @@
+title: AI in the Public Sector
+description: A graduate seminar on understanding, governing and deploying artificial intelligence in government. No coding required.
+author: Honey Dacanay
+
+# Google Analytics tag used on honeydacanay.ca. Delete this line to turn tracking off.
+google_analytics: G-DPQSKZDD57
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  parse_block_html: true
+
+plugins:
+  # GitHub Pages turns these on silently; listing them makes the site
+  # build the same way locally and on any other Jekyll host.
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+  - jekyll-default-layout
+  - jekyll-seo-tag
+relative_links:
+  enabled: true
+  collections: false
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - .github
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+optional_front_matter:
+  remove_originals: true

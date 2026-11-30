@@ -28,6 +28,8 @@ By the end of the course you will hold a completed assessment of a real institut
 
 ## Session mapping
 
+{% include diagrams/diagnostic-wheel.html %}
+
 | Session | Course topic | Dimension assessed |
 |:---:|---|---|
 | 1 | Orientation | *Choose institution; record your intuition* |

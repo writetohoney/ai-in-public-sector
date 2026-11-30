@@ -1,0 +1,116 @@
+---
+layout: default
+title: Reading list
+description: Every reading in the course, session by session, with who wrote it, plus the books for the term.
+class: wide
+---
+{%- assign readings = site.data.readings -%}
+{%- assign local = readings | where: "kind", "local" -%}
+{%- assign total = readings | size -%}
+{%- assign books = site.data.books -%}
+
+<span class="eyebrow">Reading list</span>
+<h1>What to read, <em>session by session.</em></h1>
+<p class="article-subtitle">{{ total }} readings across twelve teaching sessions, and {{ books | size }} books that run through the term. The cases span Canada, the US, the UK, Taiwan, the EU and Australia; where a reading asks you to choose one from your own jurisdiction, do. This field moves quickly, so the 2025 and 2026 items are refreshed each time the course runs.</p>
+
+<div class="stat-row">
+  <div class="stat"><span class="stat-num">{{ total }}</span><span class="stat-label">session readings</span></div>
+  <div class="stat"><span class="stat-num">12</span><span class="stat-label">teaching sessions</span></div>
+  <div class="stat"><span class="stat-num">{{ books | size }}</span><span class="stat-label">books for the term</span></div>
+  <div class="stat"><span class="stat-num">{{ local | size }}</span><span class="stat-label">from your own jurisdiction</span></div>
+</div>
+
+<section class="who-wrote" aria-label="Who wrote the readings">
+  <h2 class="plain">Who wrote it</h2>
+  {%- assign groups = readings | group_by: "source" | sort: "size" | reverse -%}
+  <div class="source-bar">
+    {%- for g in groups -%}
+    <span class="seg seg-{{ forloop.index }}" style="flex:{{ g.size }}" title="{{ g.name }}: {{ g.size }}"></span>
+    {%- endfor -%}
+  </div>
+  <ul class="source-key">
+    {%- for g in groups %}
+    <li><span class="swatch seg-{{ forloop.index }}"></span>{{ g.name }} <strong>{{ g.size }}</strong></li>
+    {%- endfor %}
+  </ul>
+  <p class="source-note">Government documents, such as Alberta's Velocity White Papers, describe the government's own work. Read them as primary sources to test, not as independent evidence.</p>
+</section>
+
+<section class="reading-session" id="books">
+  <header class="reading-session-head">
+    {% include icons/session-7.svg %}
+    <div>
+      <span class="eyebrow">All term</span>
+      <h2 class="plain">Books referenced throughout the course</h2>
+    </div>
+  </header>
+  <div class="reading-grid">
+    {%- for b in books %}
+    <article class="reading-card">
+      <div class="reading-meta">
+        <span class="reading-type">Book</span>
+        {%- if b.start %}<span class="kind-badge">Start here</span>{% endif -%}
+      </div>
+      <h3>{{ b.title }}</h3>
+      <p class="reading-by">{{ b.by }} · {{ b.year }}</p>
+      <p class="reading-note">{{ b.why }}</p>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<div class="filters" role="group" aria-label="Show readings">
+  <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">All</button>
+  <button type="button" class="chip" data-filter="local" aria-pressed="false">From your jurisdiction</button>
+  <button type="button" class="chip" data-filter="optional" aria-pressed="false">Optional</button>
+</div>
+
+{%- for s in site.data.sessions %}
+{%- assign items = readings | where: "session", s.n -%}
+{%- if items.size > 0 %}
+<section class="reading-session session-block" id="session-{{ s.n }}">
+  <header class="reading-session-head">
+    {% include icons/session-{{ s.n }}.svg %}
+    <div>
+      <span class="eyebrow">Session {{ s.n }}{% if s.dimension %} · Diagnostic: {{ s.dimension }}{% endif %}</span>
+      <h2 class="plain"><a href="{{ '/syllabus.html' | relative_url }}#{{ s.anchor }}">{{ s.title }}</a></h2>
+    </div>
+  </header>
+  <div class="reading-grid">
+    {%- for r in items %}
+    <article class="reading-card{% if r.kind == 'local' %} is-local{% endif %}" data-kind="{{ r.kind | default: 'read' }}">
+      <div class="reading-meta">
+        <span class="reading-type">{{ r.type }}</span>
+        {%- if r.kind == "local" %}<span class="kind-badge">Your jurisdiction</span>{% elsif r.kind == "optional" %}<span class="kind-badge deeper">Optional</span>{% endif -%}
+      </div>
+      <h3>{% if r.url %}<a href="{{ r.url }}">{{ r.title }}</a>{% else %}{{ r.title }}{% endif %}</h3>
+      <p class="reading-by">{{ r.by }}{% if r.year != "" %} · {{ r.year }}{% endif %}</p>
+      {%- if r.note %}<p class="reading-note">{{ r.note }}</p>{% endif %}
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
+{%- endfor %}
+
+<div class="cl-callout">
+  <span class="cl-callout-heading">Found a broken link or a wrong citation?</span>
+  <p>Tell the instructor. That is the verification problem the course's generative AI policy is about, and it doesn't exempt the person who set the policy.</p>
+</div>
+
+<script>
+  (function () {
+    var chips = document.querySelectorAll('.filters .chip');
+    var cards = document.querySelectorAll('.session-block .reading-card');
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        var f = c.dataset.filter;
+        chips.forEach(function (o) { var on = o === c; o.classList.toggle('is-on', on); o.setAttribute('aria-pressed', on); });
+        cards.forEach(function (card) { card.hidden = !(f === 'all' || card.dataset.kind === f); });
+        document.querySelectorAll('.session-block').forEach(function (s) {
+          s.hidden = !s.querySelector('.reading-card:not([hidden])');
+        });
+      });
+    });
+  })();
+</script>

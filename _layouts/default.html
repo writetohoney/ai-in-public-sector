@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {%- if site.google_analytics %}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ site.google_analytics }}');
+  </script>
+  {%- endif %}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  {% seo title=false %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <nav aria-label="Main">
+    <div class="nav-inner">
+      <a class="nav-logo" href="{{ '/' | relative_url }}">AI in the Public Sector</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="{{ '/syllabus.html' | relative_url }}"{% if page.url == '/syllabus.html' %} aria-current="page"{% endif %}>Syllabus</a></li>
+        <li><a href="{{ '/readings.html' | relative_url }}"{% if page.url == '/readings.html' %} aria-current="page"{% endif %}>Readings</a></li>
+        <li><a href="{{ '/resources/adaptive-capacity-diagnostic.html' | relative_url }}"{% if page.url == '/resources/adaptive-capacity-diagnostic.html' %} aria-current="page"{% endif %}>Diagnostic</a></li>
+        <li><a href="{{ '/resources/governance-models.html' | relative_url }}"{% if page.url == '/resources/governance-models.html' %} aria-current="page"{% endif %}>Governance models</a></li>
+        <li><a href="{{ '/formats/' | relative_url }}"{% if page.url contains '/formats/' %} aria-current="page"{% endif %}>Formats</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  {% if page.class == "home" %}
+  <main>
+    {{ content }}
+  </main>
+  {% else %}
+  <main class="article-wrap {{ page.class }}">
+    <article class="article-body">
+      {{ content }}
+    </article>
+    <div class="article-footer">
+      <a class="back-link" href="{{ '/' | relative_url }}">Course home</a>
+    </div>
+  </main>
+  {% endif %}
+
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-copy">A course by <a href="https://honeydacanay.ca">Honey Dacanay</a>. Free to teach and adapt under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+      <p class="footer-copy">Adapted with attribution from Jaxson Khan's <a href="https://github.com/jaxson/ai-policy-course">Applied AI Systems and Governance</a> and <a href="https://www.teachingpublicservice.digital">Teaching Public Service in the Digital Age</a>.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var nav = document.querySelector('nav');
+      function onScroll() { nav.classList.toggle('scrolled', window.scrollY > 8); }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+      var btn = nav.querySelector('.nav-toggle');
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open);
+        btn.textContent = open ? 'Close' : 'Menu';
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) { btn.click(); btn.focus(); }
+      });
+    })();
+  </script>
+</body>
+</html>

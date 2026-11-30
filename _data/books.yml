@@ -1,0 +1,30 @@
+# The books referenced throughout the course (from the syllabus's Recommended Readings table).
+- title: Recoding America
+  by: Jennifer Pahlka
+  year: "2023"
+  why: Why government struggles to deliver in the digital age, and how to do better.
+  start: true
+- title: Does Technology Drive History?
+  by: Smith and Marx, eds.
+  year: "1994"
+  why: "The foundational question of the course: is any of this inevitable?"
+- title: Co-Intelligence
+  by: Ethan Mollick
+  year: "2024"
+  why: A pragmatic, accessible guide to working with AI.
+- title: The Alignment Problem
+  by: Brian Christian
+  year: "2020"
+  why: How AI systems come to reflect, and distort, human values.
+- title: Power and Prediction
+  by: Agrawal, Gans and Goldfarb
+  year: "2022"
+  why: The economics of AI as cheap prediction, and what it disrupts.
+- title: A Civic Technologist's Practice Guide
+  by: Cyd Harrell
+  year: "2020"
+  why: The craft of doing technology work inside government.
+- title: Empire of AI
+  by: Karen Hao
+  year: "2025"
+  why: A critical account of the power and industry behind frontier AI.

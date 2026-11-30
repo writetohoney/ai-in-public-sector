@@ -18,6 +18,14 @@ Open course materials for a graduate seminar on artificial intelligence *in and 
 - **[`assignments/`](./assignments)** — the briefing-note and final-project briefs
 - **[`resources/`](./resources)** — the tensions ledger, the adaptive capacity diagnostic, a catalogue of governance models, and a consolidated reading list
 - **[`formats/`](./formats)** — condensed and audience-adapted versions of the course (e.g. the political-staffer intensive)
+## The course website
+
+This repo also builds the course website with GitHub Pages (Jekyll). It is meant to live at `courses.honeydacanay.ca/ai-in-public-sector/`, alongside the other courses in the catalogue. To publish it: Settings → Pages → deploy from the `main` branch, root folder.
+
+- `_layouts/default.html` and `assets/css/site.css` hold the page layout and the honeydacanay.ca stylesheet.
+- `_data/sessions.yml` drives the home-page course map; `_data/readings.yml` and `_data/books.yml` drive the [reading list page](./readings.html). If you change a reading in the syllabus, change it there too.
+- `_includes/diagrams/` holds one diagram per session, shown in the syllabus; `_includes/icons/` holds the session icons.
+
 ## Topics covered
  
 - How modern AI works — machine learning and LLMs, explained without code
@@ -60,4 +68,4 @@ This disclosure is deliberate. The course asks students to disclose and verify t
  
 ## License
  
-The original materials in this repository are licensed **CC BY 4.0** — share and adapt freely, including for your own teaching, with attribution. Cited readings and cases remain the property of their authors and publishers. See [`LICENSE.md`](./LICENSE.md).
+The original materials in this repository are licensed **CC BY 4.0** — share and adapt freely, including for your own teaching, with attribution. Cited readings and cases remain the property of their authors and publishers. See [`LICENSE`](./LICENSE).
